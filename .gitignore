@@ -1,0 +1,8 @@
+# Build artifacts
+/qr
+*.o
+
+# Editor/OS files
+*~
+*.swp
+.DS_Store
